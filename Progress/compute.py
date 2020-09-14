@@ -23,7 +23,7 @@ df = pd.DataFrame(document, columns=['Name', 'Context'])
 # Only one Job Description should be present and in docx format
 job_docs = os.listdir(job_desc_dir)
 job_desc = tx.process(
-    job_desc_dir+job_docs[0], extension='docx', encoding='ascii')
+    job_desc_dir+job_docs[1], extension='docx', encoding='ascii')
 job_desc = str(job_desc, 'utf-8')
 job_des = Cleaner.Cleaner(job_desc[0])
 
